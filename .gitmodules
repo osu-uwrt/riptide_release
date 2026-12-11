@@ -18,7 +18,7 @@
 	url = https://github.com/osu-uwrt/riptide_perception
 [submodule "src/chameleon_tf"]
 	path = src/chameleon_tf
-	url = https://github.com/coalman321/chameleon_tf
+	url = https://github.com/osu-uwrt/chameleon_tf
 [submodule "src/nortek_dvl"]
 	path = src/nortek_dvl
 	url = https://github.com/osu-uwrt/nortek_dvl
@@ -30,7 +30,7 @@
 	url = https://github.com/christianrauch/apriltag_msgs.git
 [submodule "src/apriltag_ros"]
 	path = src/apriltag_ros
-	url = https://github.com/christianrauch/apriltag_ros.git
+	url = https://github.com/osu-uwrt/apriltag_ros.git
 [submodule "src/riptide_simulator"]
 	path = src/riptide_simulator
 	url = https://github.com/osu-uwrt/riptide_simulator
